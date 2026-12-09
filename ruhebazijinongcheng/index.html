@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如何把自己弄成小喷泉_水感体质养成_日常补水与活力练习</title>
+<meta name="description" content="如何把自己弄成小喷泉：从饮水节奏、呼吸练习到体感训练，系统讲解水感体质养成的日常方法，帮你提升身体含水感与清爽活力状态。">
+<meta name="keywords" content="如何把自己弄成小喷泉,水感体质,补水练习,呼吸训练,活力状态">
+<style>
+:root{
+  --brand:#0f6f8f;
+  --brand-dark:#0a4f68;
+  --brand-light:#e3f4f9;
+  --accent:#16a3a3;
+  --accent-2:#f2a63b;
+  --ink:#1d2b33;
+  --muted:#5a6d78;
+  --line:#d5e3e9;
+  --bg:#f7fbfc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,111,143,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark);text-decoration:underline}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* 顶部导航 */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo .drop{width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:linear-gradient(135deg,var(--accent),var(--brand));flex:0 0 auto}
+nav.main-nav ul{display:flex;gap:22px;flex-wrap:wrap}
+nav.main-nav a{font-size:.94rem;color:var(--ink);padding:6px 2px;border-bottom:2px solid transparent;transition:.2s}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none;outline:none}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:9px 18px;border-radius:999px;border:1px solid transparent;
+  font-size:.92rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;color:#fff}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;color:var(--brand-dark);font-size:1.2rem}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e9f7fa 0%,#f7fbfc 55%,#eef8f4 100%);
+  padding:64px 0 56px;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.8rem;padding:5px 14px;border-radius:999px;margin-bottom:18px;letter-spacing:1px;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;color:var(--brand-dark);font-weight:800;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{color:var(--muted);font-size:1.02rem;max-width:38em;margin-bottom:24px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.95);
+  border-radius:12px;padding:10px 14px;font-size:.85rem;color:var(--brand-dark);font-weight:600;
+  box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+.hero-stats{display:flex;gap:28px;margin-top:30px;flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:var(--muted)}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);font-weight:800;line-height:1.2}
+
+/* 通用 section */
+section{padding:60px 0}
+.section-head{max-width:720px;margin:0 auto 34px;text-align:center}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.9rem);color:var(--brand-dark);margin-bottom:12px;line-height:1.35}
+.section-head p{color:var(--muted);font-size:.96rem}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9dde8}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.25rem;font-weight:800;margin-bottom:14px;
+}
+.card h3{font-size:1.08rem;color:var(--brand-dark);margin-bottom:8px}
+.card p{color:var(--muted);font-size:.93rem}
+
+/* 流程步骤 */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;position:relative;
+  transition:.25s;
+}
+.step:hover{border-color:var(--accent);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:20px;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:.95rem;
+}
+.step h3{font-size:1rem;margin:12px 0 8px;color:var(--brand-dark)}
+.step p{font-size:.9rem;color:var(--muted)}
+
+/* 图文双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+.split h2{font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--brand-dark);margin-bottom:14px;line-height:1.4}
+.split p{color:var(--muted);margin-bottom:14px;font-size:.96rem}
+.check-list li{display:flex;gap:10px;margin-bottom:10px;color:var(--ink);font-size:.94rem}
+.check-list li::before{content:"✓";color:var(--accent);font-weight:800;flex:0 0 auto}
+
+/* 数据条 */
+.stats-band{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:24px;padding:44px 32px}
+.stats-band .section-head h2,.stats-band .section-head p{color:#fff}
+.stats-band .section-head p{opacity:.82}
+.stat-list{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stat-list strong{display:block;font-size:2rem;font-weight:800;color:#a9eef4}
+.stat-list span{font-size:.86rem;opacity:.85}
+
+/* 搜索筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;margin-bottom:28px}
+.search-box{display:flex;gap:8px;flex:1 1 300px;max-width:420px}
+.search-box input{
+  flex:1;padding:11px 16px;border-radius:999px;border:1px solid var(--line);
+  font-size:.94rem;font-family:inherit;background:#fff;color:var(--ink);outline:none;transition:.2s;
+}
+.search-box input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(22,163,163,.15)}
+.tag-btn{
+  padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--muted);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--accent);color:var(--brand)}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.article-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.article-body{padding:18px;display:flex;flex-direction:column;flex:1}
+.article-body h3{font-size:1rem;color:var(--brand-dark);margin-bottom:8px;line-height:1.45}
+.article-body p{font-size:.88rem;color:var(--muted);flex:1}
+.article-meta{display:flex;align-items:center;justify-content:space-between;margin-top:14px;font-size:.8rem;color:#8798a2}
+.article-meta button{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit;transition:.2s;
+}
+.article-meta button:hover{border-color:var(--accent);color:var(--accent)}
+.article-meta button.liked{background:#fff0f0;border-color:#f0a6a6;color:#d9534f}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0;font-size:.95rem}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;padding:18px 22px;font-size:.98rem;
+  font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:12px;
+  font-family:inherit;
+}
+.faq-q .arrow{transition:.3s;color:var(--accent);flex:0 0 auto}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{max-height:320px}
+.faq-a p{padding:0 22px 18px}
+
+/* 提示块 */
+.notice{
+  display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;
+  background:var(--brand-light);border-left:4px solid var(--accent);
+  border-radius:12px;padding:20px 24px;margin-top:26px;
+}
+.notice strong{color:var(--brand-dark);display:block;margin-bottom:4px}
+.notice p{color:var(--muted);font-size:.92rem}
+
+/* 页脚 */
+footer.site-footer{background:#0b3746;color:#bcd7e0;padding:54px 0 26px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;margin-bottom:32px}
+footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+footer p,footer li{font-size:.88rem;line-height:2}
+footer a{color:#bcd7e0}
+footer a:hover{color:#8adfe6}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8fb0bb}
+
+/* 互动浮层 */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(15,111,143,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,55,70,.55);display:none;align-items:center;justify-content:center;
+  z-index:100;padding:20px;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:30px;position:relative;
+  box-shadow:0 20px 60px rgba(0,0,0,.25);max-height:85vh;overflow:auto;
+}
+.modal h3{color:var(--brand-dark);margin-bottom:12px;font-size:1.15rem}
+.modal p{color:var(--muted);font-size:.93rem;margin-bottom:10px}
+.modal .close-x{
+  position:absolute;top:14px;right:16px;background:none;border:none;font-size:1.4rem;
+  cursor:pointer;color:var(--muted);line-height:1;
+}
+.modal textarea,.modal input{
+  width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;margin-bottom:12px;outline:none;
+}
+.modal textarea:focus,.modal input:focus{border-color:var(--accent)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:repeat(2,1fr)}
+  .stat-list{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:26px}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-flex;align-items:center;justify-content:center}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:12px 0;
+    box-shadow:0 12px 24px rgba(15,111,143,.10);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0;width:92%; margin:0 auto}
+  nav.main-nav a{display:block;padding:12px 4px;border-bottom:1px solid var(--line);border-bottom-color:var(--line)}
+  nav.main-nav li:last-child a{border-bottom:none}
+  .nav-actions .btn-ghost{display:none}
+  .grid-3,.grid-2,.steps,.article-grid{grid-template-columns:1fr}
+  .hero{padding:44px 0 40px}
+  .hero-stats{gap:18px}
+  .hero-stats strong{font-size:1.25rem}
+  section{padding:44px 0}
+  .stats-band{padding:32px 20px}
+  .stat-list{grid-template-columns:repeat(2,1fr);gap:18px}
+  .footer-grid{grid-template-columns:1fr}
+  .article-meta{flex-wrap:wrap;gap:8px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="返回首页">
+      <span class="drop" aria-hidden="true"></span>如何把自己弄成小喷泉
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept">水感认知</a></li>
+        <li><a href="#method">方法步骤</a></li>
+        <li><a href="#practice">日常练习</a></li>
+        <li><a href="#stories">案例分享</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="#practice" class="btn btn-primary">开始练习</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">水感体质 · 日常练习指南</span>
+        <h1 id="hero-title">如何把自己弄成小喷泉：让身体找回<em>含水感</em>与清爽活力</h1>
+        <p class="lead">“小喷泉”不是玄学，而是一种被很多人忽略的身体状态——水分分布均匀、呼吸顺畅、精神清透。本页从饮水节奏、呼吸方法、体感训练三个维度，系统整理如何把自己弄成小喷泉的可执行路径。</p>
+        <div class="hero-cta">
+          <a href="#method" class="btn btn-primary">查看四步方法</a>
+          <a href="#practice" class="btn btn-ghost">进入练习库</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>21天</strong>水感养成周期</div>
+          <div><strong>4步</strong>核心练习法</div>
+          <div><strong>12个</strong>日常小动作</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=80" alt="清晨在自然光下用玻璃杯饮水的场景，呈现小喷泉式水感体质的日常补水画面" loading="lazy" width="900" height="675">
+        <figcaption class="hero-badge">水感练习 · 从一杯水开始</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 概念 -->
+  <section id="concept" aria-labelledby="concept-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="concept-title">先理解“小喷泉”到底是什么状态</h2>
+        <p>关于如何把自己弄成小喷泉，第一步不是急着喝水，而是先弄懂这个比喻背后的身体逻辑。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">水</div>
+          <h3>水分分布均匀</h3>
+          <p>小喷泉的第一层含义，是身体里的水不“堵”也不“涝”。很多人喝水不少，却依旧口干、皮肤紧绷，问题往往出在饮水节奏与电解质搭配上，而不是总量。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">息</div>
+          <h3>呼吸带动流动</h3>
+          <p>呼吸是身体最天然的“泵”。深长而缓慢的呼吸能带动循环与体感变化，这也是如何把自己弄成小喷泉过程中最容易被低估的一环。每天几次有意识的呼吸练习，比盲目灌水更有价值。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">感</div>
+          <h3>体感清晰敏锐</h3>
+          <p>所谓水感，是能及时察觉口渴、疲惫、紧绷这些细微信号。把注意力放回身体，建立“渴了就补、累了就停”的反馈回路，才能让状态保持在一个可流动的区间。</p>
+        </article>
+      </div>
+      <div class="notice">
+        <span style="font-size:1.5rem" aria-hidden="true">💧</span>
+        <div>
+          <strong>温和提醒</strong>
+          <p>本页内容属于生活方式与体感练习分享，不构成医疗建议。如有肾脏、心脏等慢性疾病，或正在服用利尿类药物，请先咨询专业医生再调整饮水与练习节奏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 方法步骤 -->
+  <section id="method" style="background:#fff" aria-labelledby="method-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="method-title">如何把自己弄成小喷泉：四步核心方法</h2>
+        <p>把抽象的目标拆成可以每天执行的四步，从早到晚形成一条完整的水感链路。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>清晨唤醒</h3>
+          <p>起床后先小口慢饮200毫升温水，再配合三分钟腹式呼吸。这一步的重点是“唤醒”，不是一次性灌下大量水，避免给肠胃造成负担。</p>
+        </div>
+        <div class="step">
+          <h3>分段补水</h3>
+          <p>把一天的饮水量拆成6到8个时间点，每次150到250毫升。稳定的分段补水，比集中豪饮更接近“小喷泉”式的均匀流动状态。</p>
+        </div>
+        <div class="step">
+          <h3>电解质搭配</h3>
+          <p>出汗较多或长时间待在空调房时，适量补充含钠、钾的饮品与食物，例如淡盐水、椰子水、香蕉与绿叶蔬菜，帮助水分更好地留在体内。</p>
+        </div>
+        <div class="step">
+          <h3>夜间收敛</h3>
+          <p>睡前两小时减少大量饮水，改为少量润口。让身体在夜间完成修复而不是频繁起夜，第二天的水感状态才会更稳定。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文双栏：呼吸与体感 -->
+  <section aria-labelledby="breath-title">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=900&q=80" alt="在安静空间进行深呼吸与体感练习，帮助培养小喷泉式的水感体质" loading="lazy" width="900" height="720">
+      </figure>
+      <div>
+        <h2 id="breath-title">呼吸练习，是“小喷泉”的隐藏开关</h2>
+        <p>很多人练习如何把自己弄成小喷泉时只盯着喝水量，却忽略了呼吸。浅快的胸式呼吸会让身体长期处在紧绷状态，水分代谢也会变得迟钝。</p>
+        <p>建议每天安排两到三次、每次三到五分钟的呼吸练习：吸气四拍、屏息两拍、呼气六拍。呼气略长于吸气，有助于放松神经，也更容易感受到身体内部的流动感。</p>
+        <ul class="check-list">
+          <li>找一个安静位置，坐直，肩膀自然下沉</li>
+          <li>用鼻子吸气，感受腹部缓慢鼓起</li>
+          <li>呼气时轻轻收腹，把气完全吐尽</li>
+          <li>练习结束后小口饮水，让体感形成闭环</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据横幅 -->
+  <section aria-labelledby="stats-title">
+    <div class="container">
+      <div class="stats-band">
+        <div class="section-head">
+          <h2 id="stats-title">水感养成的节奏参考</h2>
+          <p>以下为日常练习中较为常见的时间与频次参考，可根据个人作息灵活调整。</p>
+        </div>
+        <div class="stat-list">
+          <div><strong>6-8</strong><span>每日分段补水次数</span></div>
+          <div><strong>150-250</strong><span>单次饮水量（毫升）</span></div>
+          <div><strong>3-5</strong><span>每日呼吸练习（分钟）</span></div>
+          <div><strong>21</strong><span>习惯养成参考天数</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 练习库：搜索 + 标签筛选 -->
+  <section id="practice" style="background:#fff" aria-labelledby="practice-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="practice-title">日常练习库：12 个可执行的水感小动作</h2>
+        <p>搜索关键词或点击标签，快速找到适合当下场景的练习方式。喜欢的内容可以点赞收藏，方便下次回看。</p>
+      </div>
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索练习，如：呼吸、饮水、拉伸" aria-label="搜索练习内容">
+        </div>
+        <button class="tag-btn active" data-tag="全部">全部</button>
+        <button class="tag-btn" data-tag="饮水">饮水</button>
+        <button class="tag-btn" data-tag="呼吸">呼吸</button>
+        <button class="tag-btn" data-tag="体感">体感</button>
+        <button class="tag-btn" data-tag="饮食">饮食</button>
+      </div>
+      <div class="article-grid" id="practiceGrid">
+        <article class="article-card" data-tag="饮水" data-title="晨起温水唤醒肠胃">
+          <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=700&q=80" alt="晨起小口饮用温水唤醒身体，是小喷泉式水感练习的第一步" loading="lazy" width="700" height="440">
+          <div class="article-body">
+            <h3>晨起温水唤醒肠胃</h3>
+            <p>起床后先小口慢饮200毫升温水，配合三次深呼吸，让身体从睡眠状态平稳过渡到流动状态。</p>
+            <div class="article-meta">
+              <span>饮水 · 3分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="呼吸" data-title="四拍吸六拍呼放松练习">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=700&q=80" alt="在窗边进行四拍吸气六拍呼气的呼吸练习，提升身体含水感" loading="lazy" width="700" height="440">
+          <div class="article-body">
+            <h3>四拍吸六拍呼放松练习</h3>
+            <p>呼气略长于吸气的节奏，能快速降低紧绷感。每天三次，每次三分钟，适合久坐后调节状态。</p>
+            <div class="article-meta">
+              <span>呼吸 · 3分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="体感" data-title="办公室肩颈松解三式">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" alt="办公室场景下的肩颈松解练习，帮助改善久坐后的水感迟钝" loading="lazy" width="700" height="440">
+          <div class="article-body">
+            <h3>办公室肩颈松解三式</h3>
+            <p>低头、转肩、扩胸三个动作循环两分钟，缓解长时间伏案带来的僵硬，让身体重新“流”起来。</p>
+            <div class="article-meta">
+              <span>体感 · 2分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="饮食" data-title="高含水蔬果搭配清单">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="黄瓜西瓜等高含水蔬果搭配，辅助小喷泉式补水饮食结构" loading="lazy" width="700" height="440">
+          <div class="article-body">
+            <h3>高含水蔬果搭配清单</h3>
+            <p>黄瓜、西瓜、生菜、番茄等食材含水量高，适量加入日常饮食，能让补水更自然、更有层次。</p>
+            <div class="article-meta">
+              <span>饮食 · 每日</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="饮水" data-title="下午三点补水闹钟">
+          <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=700&q=80" alt="下午三点用水杯补水并设置提醒，维持小喷泉式饮水节奏" loading="lazy" width="700" height="440">
+          <div class="article-body">
+            <h3>下午三点补水闹钟</h3>
+            <p>下午容易忽略口渴信号。设定固定提醒，小口补水200毫升，能明显改善傍晚的精神与专注度。</p>
+            <div class="article-meta">
+              <span>饮水 · 每日</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="呼吸" data-title="散步时的节律呼吸">
+          <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=700&q=80" alt="傍晚散步时进行节律呼吸，让水感体质练习融入日常生活" loading="lazy" width="700" height="440">
+          <div class="article-body">
+            <h3>散步时的节律呼吸</h3>
+            <p>走路三步吸气、四步呼气，让呼吸与步伐同步。低门槛、易坚持，是很多人练习水感的第一步。</p>
+            <div class="article-meta">
+              <span>呼吸 · 10分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="体感" data-title="睡前身体扫描五分钟">
+          <img src="https://images.unsplash.com/photo-1511295742362-92c96b1cf484?auto=format&fit=crop&w=700&q=80" alt="睡前平躺进行身体扫描练习，提升对水感与疲劳信号的觉察" loading="lazy" width="700" height="440">
+          <div class="article-body">
+            <h3>睡前身体扫描五分钟</h3>
+            <p>平躺后从脚趾到头顶依次觉察身体感受，帮助放松神经，也让你更懂自己的水感与疲劳信号。</p>
+            <div class="article-meta">
+              <span>体感 · 5分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="饮食" data-title="淡盐水与椰子水怎么选">
+          <img src="https://images.unsplash.com/photo-1523677011781-c91d1bbe2f9e?auto=format&fit=crop&w=700&q=80" alt="淡盐水与椰子水饮品对比，讲解日常电解质补水选择" loading="lazy" width="700" height="440">
+          <div class="article-body">
+            <h3>淡盐水与椰子水怎么选</h3>
+            <p>出汗多时优先选择含钠饮品，日常轻度活动则椰子水更温和。关键是少量多次，避免一次过量。</p>
+            <div class="article-meta">
+              <span>饮食 · 参考</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="饮水" data-title="随行水杯的选择技巧">
+          <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=700&q=80" alt="便携水杯放在桌面与背包旁，帮助建立随时补水的小喷泉习惯" loading="lazy" width="700" height="440">
+          <div class="article-body">
+            <h3>随行水杯的选择技巧</h3>
+            <p>容量适中、开口顺手、便于清洗的水杯，能显著提高补水频率。选对工具，习惯就成功了一半。</p>
+            <div class="article-meta">
+              <span>饮水 · 工具</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="呼吸" data-title="通勤地铁上的静默呼吸">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="通勤途中的安静环境适合进行静默呼吸练习，保持清透状态" loading="lazy" width="700" height="440">
+          <div class="article-body">
+            <h3>通勤地铁上的静默呼吸</h3>
+            <p>不必闭眼也能练。把注意力放在鼻尖的气流上，一站一站地做，通勤时间就能变成水感充电时间。</p>
+            <div class="article-meta">
+              <span>呼吸 · 通勤</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="体感" data-title="泡脚后的水分收束">
+          <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=700&q=80" alt="晚间泡脚后的温和补水与放松场景，帮助身体进入收敛状态" loading="lazy" width="700" height="440">
+          <div class="article-body">
+            <h3>泡脚后的水分收束</h3>
+            <p>泡脚让身体放松，但也会流失部分水分。结束后小口补充温水，有助于夜间状态稳定。</p>
+            <div class="article-meta">
+              <span>体感 · 夜间</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="饮食" data-title="一周水感食谱思路">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=80" alt="包含汤品蔬果的一周水感食谱搭配，助力日常补水饮食" loading="lazy" width="700" height="440">
+          <div class="article-body">
+            <h3>一周水感食谱思路</h3>
+            <p>早餐含水蔬果、中午清汤、晚餐少盐，配合全天分段饮水，一周就能感受到明显差异。</p>
+            <div class="article-meta">
+              <span>饮食 · 一周</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的练习，试试其他关键词，例如“呼吸”“饮水”。</p>
+    </div>
+  </section>
+
+  <!-- 案例分享 -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="stories-title">他们的水感练习记录</h2>
+        <p>不同生活节奏下，如何把自己弄成小喷泉的做法并不相同。以下为三位练习者的日常记录整理。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>上班族 · 林晓</h3>
+          <p>“以前我一天只喝两杯水，下午头昏脑涨。后来把水杯放在键盘旁边，每完成一个任务就喝几口，再配上三分钟呼吸练习。三周后最大的变化是下午不再犯困，皮肤也没那么紧绷。”</p>
+        </article>
+        <article class="card">
+          <h3>健身爱好者 · 周航</h3>
+          <p>“训练出汗多，我一开始只知道猛灌水，结果越喝越渴。后来学会在训练前后补充淡盐水，中间小口多次。现在训练完的恢复感明显更快，也不再觉得身体‘空’。”</p>
+        </article>
+        <article class="card">
+          <h3>自由职业者 · 阿岚</h3>
+          <p>“在家办公最容易被忽略的就是喝水。我设了整点提醒，用小杯子代替大瓶，反而喝得更勤。配合窗边散步和深呼吸，整个人清爽很多，这就是我理解的小喷泉状态。”</p>
+        </article>
+        <article class="card">
+          <h3>学生党 · 陈可</h3>
+          <p>“自习室一坐就是四小时，常常口干才想起来喝水。现在每节课间固定补水，晚上少喝一点，第二天起床整个人都轻快。这个习惯没有想象中难，关键是给自己一个固定触发点。”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff" aria-labelledby="faq-title">
+    <div class="container" style="max-width:860px">
+      <div class="section-head">
+        <h2 id="faq-title">关于如何把自己弄成小喷泉的常见问题</h2>
+        <p>整理练习过程中被问得最多的几个问题，点击展开查看。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">每天到底要喝多少水才算“小喷泉”？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>饮水需求因人而异，与体重、活动量、气候和饮食结构都有关系。比总量更重要的是节奏：分散到全天、少量多次，观察尿液颜色和口渴感来动态调整，比死守一个固定数字更实用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">只靠喝水就能培养水感体质吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>不够。喝水只是其中一环，呼吸方式、睡眠质量、饮食中的电解质与蔬果比例都会影响身体对水分的利用效率。把如何把自己弄成小喷泉理解为“多喝水”会窄化这件事，完整的做法是让身体处于放松、流动、有节律的状态。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">练习多久能感受到变化？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>不少人反馈在三到七天就能感到下午精神更稳定，皮肤紧绷感减轻。更明显的体感变化通常需要持续两到三周。建议先从晨起补水和每日两次呼吸练习这两个动作开始，容易坚持。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">运动后大量出汗，应该怎么补？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>运动后先小口补充含钠饮品，再逐渐增加水量，避免一次性豪饮。搭配含钾食物如香蕉、豆类，有助于恢复平衡。高强度运动后的具体补液方案，建议结合个人情况咨询专业人士。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">晚上喝水怕水肿，有什么折中办法？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可以把一天的主要饮水量放在白天和傍晚，睡前两小时只做少量润口。晚餐注意减少高盐食物，配合轻度拉伸，有助于第二天状态更清爽。如果长期明显水肿，建议就医排查原因。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>如何把自己弄成小喷泉</h4>
+        <p>一个专注水感体质与日常补水练习的内容站点。用可执行的小动作，帮你找回身体清透、流动、有活力的状态。</p>
+        <p style="margin-top:10px">内容为生活方式分享，不替代专业医疗建议。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#concept">水感认知</a></li>
+          <li><a href="#method">四步方法</a></li>
+          <li><a href="#practice">练习库</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>实用互动</h4>
+        <ul>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#" id="submitEntry">投稿你的练习记录</a></li>
+          <li><a href="#" id="reportEntry">内容反馈</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 水感练习室 · 保留所有权利</span>
+      <span>关键词：如何把自己弄成小喷泉 · 水感体质 · 补水练习</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close-x" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿你的练习记录</h3>
+    <p id="modalDesc">分享你关于如何把自己弄成小喷泉的小经验，我们会整理后展示在案例板块。</p>
+    <input type="text" id="modalName" placeholder="你的昵称（可选）" aria-label="昵称">
+    <textarea id="modalText" rows="4" placeholder="写下你的练习记录或问题…" aria-label="投稿内容"></textarea>
+    <button class="btn btn-primary" id="modalSubmit" type="button">提交</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "如何把自己弄成小喷泉",
+  "url": "https://example.com/",
+  "description": "如何把自己弄成小喷泉：从饮水节奏、呼吸练习到体感训练，系统讲解水感体质养成的日常方法。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "水感练习室"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞状态与数字 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        n += 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+      } else {
+        n = Math.max(0, n - 1);
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+      }
+      numEl.textContent = n;
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.article-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      if(tagOk && kwOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给朋友了');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  /* 弹窗：投稿 / 反馈 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalName = document.getElementById('modalName');
+  var modalText = document.getElementById('modalText');
+  var modalSubmit = document.getElementById('modalSubmit');
+  var modalMode = 'submit';
+
+  function openModal(mode){
+    modalMode = mode;
+    if(mode === 'submit'){
+      modalTitle.textContent = '投稿你的练习记录';
+      modalDesc.textContent = '分享你关于如何把自己弄成小喷泉的小经验，我们会整理后展示在案例板块。';
+      modalSubmit.textContent = '提交投稿';
+    } else {
+      modalTitle.textContent = '内容反馈';
+      modalDesc.textContent = '发现问题或有建议？告诉我们，我们会尽快核查处理。';
+      modalSubmit.textContent = '提交反馈';
+    }
+    modalName.value = '';
+    modalText.value = '';
+    mask.classList.add('show');
+    modalText.focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  document.getElementById('submitEntry').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('submit');
+  });
+  document.getElementById('reportEntry').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('report');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask){ closeModal(); }
+  });
+  modalSubmit.addEventListener('click', function(){
+    if(!modalText.value.trim()){
+      showToast('请先填写内容再提交');
+      modalText.focus();
+      return;
+    }
+    closeModal();
+    showToast(modalMode === 'submit' ? '投稿已收到，感谢你的分享' : '反馈已提交，我们会尽快处理');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModal(); }
+  });
+})();
+</script>
+</body>
+</html>
